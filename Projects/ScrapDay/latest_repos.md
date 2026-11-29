@@ -1,7 +1,7 @@
-# Latest Repositories (2026-11-26 .. 2026-11-28)
+# Latest Repositories (2026-11-27 .. 2026-11-29)
 
-- [ZiZc3/VI-Patch](https://github.com/ZiZc3/VI-Patch) (656)
-- [Slaktarn700/SlaktarnVI](https://github.com/Slaktarn700/SlaktarnVI) (215)
-- [ghousiadairyfood-svg/warface-desktop-utility](https://github.com/ghousiadairyfood-svg/warface-desktop-utility) (214)
-- [BoMaseko/youtube-like-bot](https://github.com/BoMaseko/youtube-like-bot) (214)
-- [rukayyaahmad20266-web/ue-playstation-gamepad](https://github.com/rukayyaahmad20266-web/ue-playstation-gamepad) (214)
+- [forguse/ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill) (278)
+- [nullmoth/daisy](https://github.com/nullmoth/daisy) (243)
+- [RParagon/Launcher-do-rafa](https://github.com/RParagon/Launcher-do-rafa) (125)
+- [MopMonkAI/MopMonk-DS-1.0-Preview](https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview) (122)
+- [emilnator/orbit](https://github.com/emilnator/orbit) (80)
