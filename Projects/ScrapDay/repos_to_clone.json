@@ -1,32 +1,32 @@
 [
   {
-    "name": "forguse/ref-to-pptx-skill",
-    "clone_url": "https://github.com/forguse/ref-to-pptx-skill.git",
-    "stars": 278,
-    "size": 344
-  },
-  {
     "name": "nullmoth/daisy",
     "clone_url": "https://github.com/nullmoth/daisy.git",
-    "stars": 243,
+    "stars": 408,
     "size": 4156
   },
   {
-    "name": "RParagon/Launcher-do-rafa",
-    "clone_url": "https://github.com/RParagon/Launcher-do-rafa.git",
-    "stars": 125,
-    "size": 3942
+    "name": "forguse/ref-to-pptx-skill",
+    "clone_url": "https://github.com/forguse/ref-to-pptx-skill.git",
+    "stars": 328,
+    "size": 344
   },
   {
-    "name": "MopMonkAI/MopMonk-DS-1.0-Preview",
-    "clone_url": "https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview.git",
-    "stars": 122,
-    "size": 1116
+    "name": "Clasponpierce/pokerwise-ai-trainer",
+    "clone_url": "https://github.com/Clasponpierce/pokerwise-ai-trainer.git",
+    "stars": 233,
+    "size": 3671
   },
   {
-    "name": "emilnator/orbit",
-    "clone_url": "https://github.com/emilnator/orbit.git",
-    "stars": 80,
-    "size": 1751
+    "name": "CrushCraneModify/poker-tiltguard",
+    "clone_url": "https://github.com/CrushCraneModify/poker-tiltguard.git",
+    "stars": 191,
+    "size": 2980
+  },
+  {
+    "name": "Rivetsestation/sparkbot",
+    "clone_url": "https://github.com/Rivetsestation/sparkbot.git",
+    "stars": 184,
+    "size": 3832
   }
 ]
