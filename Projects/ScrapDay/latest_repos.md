@@ -1,7 +1,7 @@
-# Latest Repositories (2026-11-27 .. 2026-11-29)
+# Latest Repositories (2026-11-28 .. 2026-11-30)
 
-- [nullmoth/daisy](https://github.com/nullmoth/daisy) (408)
-- [forguse/ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill) (328)
-- [Clasponpierce/pokerwise-ai-trainer](https://github.com/Clasponpierce/pokerwise-ai-trainer) (233)
-- [CrushCraneModify/poker-tiltguard](https://github.com/CrushCraneModify/poker-tiltguard) (191)
-- [Rivetsestation/sparkbot](https://github.com/Rivetsestation/sparkbot) (184)
+- [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) (368)
+- [elkar84/openxcom-windows-strategy-game](https://github.com/elkar84/openxcom-windows-strategy-game) (282)
+- [raven8546/directdraw-compatibility-wrapper](https://github.com/raven8546/directdraw-compatibility-wrapper) (258)
+- [vigil58432/starfield-skyrim-fallout-mod-load-order-manager](https://github.com/vigil58432/starfield-skyrim-fallout-mod-load-order-manager) (241)
+- [0x-402/GTA-VI-PS5-Arabic-Patch](https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch) (192)
