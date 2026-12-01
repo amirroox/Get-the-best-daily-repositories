@@ -1,7 +1,7 @@
-# Latest Repositories (2026-11-28 .. 2026-11-30)
+# Latest Repositories (2026-11-29 .. 2026-12-01)
 
-- [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) (368)
-- [elkar84/openxcom-windows-strategy-game](https://github.com/elkar84/openxcom-windows-strategy-game) (282)
-- [raven8546/directdraw-compatibility-wrapper](https://github.com/raven8546/directdraw-compatibility-wrapper) (258)
-- [vigil58432/starfield-skyrim-fallout-mod-load-order-manager](https://github.com/vigil58432/starfield-skyrim-fallout-mod-load-order-manager) (241)
-- [0x-402/GTA-VI-PS5-Arabic-Patch](https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch) (192)
+- [Wangdev0/ebti](https://github.com/Wangdev0/ebti) (781)
+- [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) (713)
+- [maam00/fujikit](https://github.com/maam00/fujikit) (152)
+- [dqev/rustorizer](https://github.com/dqev/rustorizer) (144)
+- [joeseesun/qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) (127)

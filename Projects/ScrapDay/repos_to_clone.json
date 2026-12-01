@@ -1,32 +1,32 @@
 [
   {
+    "name": "Wangdev0/ebti",
+    "clone_url": "https://github.com/Wangdev0/ebti.git",
+    "stars": 781,
+    "size": 1882
+  },
+  {
     "name": "EchoStretch/kstuff-ng",
     "clone_url": "https://github.com/EchoStretch/kstuff-ng.git",
-    "stars": 368,
-    "size": 614
+    "stars": 713,
+    "size": 633
   },
   {
-    "name": "elkar84/openxcom-windows-strategy-game",
-    "clone_url": "https://github.com/elkar84/openxcom-windows-strategy-game.git",
-    "stars": 282,
-    "size": 4840
+    "name": "maam00/fujikit",
+    "clone_url": "https://github.com/maam00/fujikit.git",
+    "stars": 152,
+    "size": 512
   },
   {
-    "name": "raven8546/directdraw-compatibility-wrapper",
-    "clone_url": "https://github.com/raven8546/directdraw-compatibility-wrapper.git",
-    "stars": 258,
-    "size": 2889
+    "name": "dqev/rustorizer",
+    "clone_url": "https://github.com/dqev/rustorizer.git",
+    "stars": 144,
+    "size": 299
   },
   {
-    "name": "vigil58432/starfield-skyrim-fallout-mod-load-order-manager",
-    "clone_url": "https://github.com/vigil58432/starfield-skyrim-fallout-mod-load-order-manager.git",
-    "stars": 241,
-    "size": 3635
-  },
-  {
-    "name": "0x-402/GTA-VI-PS5-Arabic-Patch",
-    "clone_url": "https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch.git",
-    "stars": 192,
-    "size": 2538
+    "name": "joeseesun/qiaomu-ui-learn-agy",
+    "clone_url": "https://github.com/joeseesun/qiaomu-ui-learn-agy.git",
+    "stars": 127,
+    "size": 3906
   }
 ]
