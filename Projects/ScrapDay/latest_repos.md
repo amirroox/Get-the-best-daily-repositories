@@ -1,7 +1,7 @@
-# Latest Repositories (2026-11-30 .. 2026-12-02)
+# Latest Repositories (2026-12-01 .. 2026-12-03)
 
-- [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) (657)
-- [paoloanzn/ane-native](https://github.com/paoloanzn/ane-native) (149)
-- [tsssgoofy/lowtide-vi](https://github.com/tsssgoofy/lowtide-vi) (143)
-- [rohamrajabzadeh/raspberry-vpn](https://github.com/rohamrajabzadeh/raspberry-vpn) (142)
-- [0xjohnnydev/macbox-gdk](https://github.com/0xjohnnydev/macbox-gdk) (102)
+- [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) (303)
+- [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) (216)
+- [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) (215)
+- [cementostrichsport/Optimizer](https://github.com/cementostrichsport/Optimizer) (214)
+- [PrivateInverter/ComfyUI](https://github.com/PrivateInverter/ComfyUI) (214)
