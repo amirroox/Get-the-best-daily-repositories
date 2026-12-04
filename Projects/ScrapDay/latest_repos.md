@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-01 .. 2026-12-03)
+# Latest Repositories (2026-12-02 .. 2026-12-04)
 
-- [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) (303)
-- [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) (216)
-- [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) (215)
-- [cementostrichsport/Optimizer](https://github.com/cementostrichsport/Optimizer) (214)
-- [PrivateInverter/ComfyUI](https://github.com/PrivateInverter/ComfyUI) (214)
+- [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) (643)
+- [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) (489)
+- [qubitsolana/solanaqubit](https://github.com/qubitsolana/solanaqubit) (147)
+- [manemaidinferno/phoneport-scrcpy-gui](https://github.com/manemaidinferno/phoneport-scrcpy-gui) (122)
+- [florianjsun/google-one-multiline](https://github.com/florianjsun/google-one-multiline) (122)
