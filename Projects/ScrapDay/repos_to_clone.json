@@ -2,31 +2,31 @@
   {
     "name": "rinbayconra1977/mit-institute-free-ai-api",
     "clone_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api.git",
-    "stars": 514,
+    "stars": 863,
     "size": 83
   },
   {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "clone_url": "https://github.com/okimesem1983/blender-ai-mcp-addon.git",
-    "stars": 509,
+    "stars": 845,
     "size": 345
+  },
+  {
+    "name": "viante-ai/free-face-recognition",
+    "clone_url": "https://github.com/viante-ai/free-face-recognition.git",
+    "stars": 455,
+    "size": 599
   },
   {
     "name": "Ramitalab/ruta-ciberseguridad",
     "clone_url": "https://github.com/Ramitalab/ruta-ciberseguridad.git",
-    "stars": 190,
+    "stars": 189,
     "size": 2565
   },
   {
     "name": "shadcn/laravel-starter-kits",
     "clone_url": "https://github.com/shadcn/laravel-starter-kits.git",
-    "stars": 120,
+    "stars": 142,
     "size": 622
-  },
-  {
-    "name": "alchaincyf/huashu-douyin-kit",
-    "clone_url": "https://github.com/alchaincyf/huashu-douyin-kit.git",
-    "stars": 119,
-    "size": 616
   }
 ]
