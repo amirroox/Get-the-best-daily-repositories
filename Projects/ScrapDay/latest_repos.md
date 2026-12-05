@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-02 .. 2026-12-04)
+# Latest Repositories (2026-12-03 .. 2026-12-05)
 
-- [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) (643)
-- [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) (489)
-- [qubitsolana/solanaqubit](https://github.com/qubitsolana/solanaqubit) (147)
-- [manemaidinferno/phoneport-scrcpy-gui](https://github.com/manemaidinferno/phoneport-scrcpy-gui) (122)
-- [florianjsun/google-one-multiline](https://github.com/florianjsun/google-one-multiline) (122)
+- [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) (514)
+- [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) (509)
+- [Ramitalab/ruta-ciberseguridad](https://github.com/Ramitalab/ruta-ciberseguridad) (190)
+- [shadcn/laravel-starter-kits](https://github.com/shadcn/laravel-starter-kits) (120)
+- [alchaincyf/huashu-douyin-kit](https://github.com/alchaincyf/huashu-douyin-kit) (119)
