@@ -1,32 +1,32 @@
 [
   {
-    "name": "rinbayconra1977/mit-institute-free-ai-api",
-    "clone_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api.git",
-    "stars": 863,
-    "size": 83
+    "name": "PIE-xu/WCDuoGlass",
+    "clone_url": "https://github.com/PIE-xu/WCDuoGlass.git",
+    "stars": 203,
+    "size": 94
   },
   {
-    "name": "okimesem1983/blender-ai-mcp-addon",
-    "clone_url": "https://github.com/okimesem1983/blender-ai-mcp-addon.git",
-    "stars": 845,
+    "name": "mogons/post-quantum-cryptography-rs",
+    "clone_url": "https://github.com/mogons/post-quantum-cryptography-rs.git",
+    "stars": 136,
+    "size": 2567
+  },
+  {
+    "name": "kuraneko1/gemini-desktop-commander-mcp",
+    "clone_url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp.git",
+    "stars": 105,
     "size": 345
   },
   {
-    "name": "viante-ai/free-face-recognition",
-    "clone_url": "https://github.com/viante-ai/free-face-recognition.git",
-    "stars": 455,
-    "size": 599
+    "name": "MiaM1ku/uu-enhance-android",
+    "clone_url": "https://github.com/MiaM1ku/uu-enhance-android.git",
+    "stars": 99,
+    "size": 135
   },
   {
-    "name": "Ramitalab/ruta-ciberseguridad",
-    "clone_url": "https://github.com/Ramitalab/ruta-ciberseguridad.git",
-    "stars": 189,
-    "size": 2565
-  },
-  {
-    "name": "shadcn/laravel-starter-kits",
-    "clone_url": "https://github.com/shadcn/laravel-starter-kits.git",
-    "stars": 142,
-    "size": 622
+    "name": "agnogad/ohmyrust",
+    "clone_url": "https://github.com/agnogad/ohmyrust.git",
+    "stars": 67,
+    "size": 78
   }
 ]

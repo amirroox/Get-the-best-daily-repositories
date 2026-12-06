@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-03 .. 2026-12-05)
+# Latest Repositories (2026-12-04 .. 2026-12-06)
 
-- [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) (863)
-- [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) (845)
-- [viante-ai/free-face-recognition](https://github.com/viante-ai/free-face-recognition) (455)
-- [Ramitalab/ruta-ciberseguridad](https://github.com/Ramitalab/ruta-ciberseguridad) (189)
-- [shadcn/laravel-starter-kits](https://github.com/shadcn/laravel-starter-kits) (142)
+- [PIE-xu/WCDuoGlass](https://github.com/PIE-xu/WCDuoGlass) (203)
+- [mogons/post-quantum-cryptography-rs](https://github.com/mogons/post-quantum-cryptography-rs) (136)
+- [kuraneko1/gemini-desktop-commander-mcp](https://github.com/kuraneko1/gemini-desktop-commander-mcp) (105)
+- [MiaM1ku/uu-enhance-android](https://github.com/MiaM1ku/uu-enhance-android) (99)
+- [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust) (67)
