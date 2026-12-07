@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-04 .. 2026-12-06)
+# Latest Repositories (2026-12-05 .. 2026-12-07)
 
-- [PIE-xu/WCDuoGlass](https://github.com/PIE-xu/WCDuoGlass) (330)
-- [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) (197)
-- [Oiltheexemplify/ai-crypto-signals](https://github.com/Oiltheexemplify/ai-crypto-signals) (177)
-- [classinspectorseam/mt5-gold-scalper-ea](https://github.com/classinspectorseam/mt5-gold-scalper-ea) (176)
-- [Onyxoacolander/ai-image-upscaler](https://github.com/Onyxoacolander/ai-image-upscaler) (176)
+- [huami1314/WCLab](https://github.com/huami1314/WCLab) (206)
+- [d3xvn/pawn](https://github.com/d3xvn/pawn) (170)
+- [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) (142)
+- [Eas00000n/persona-loop](https://github.com/Eas00000n/persona-loop) (119)
+- [kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver](https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver) (119)
