@@ -1,26 +1,14 @@
 [
   {
-    "name": "LoreanXavier/WinCompositorGuard",
-    "clone_url": "https://github.com/LoreanXavier/WinCompositorGuard.git",
-    "stars": 282,
-    "size": 332
-  },
-  {
-    "name": "veristack-ai/id-document-verification-api-python",
-    "clone_url": "https://github.com/veristack-ai/id-document-verification-api-python.git",
-    "stars": 242,
-    "size": 1963
+    "name": "RitOnchain/awesome-claude-trading",
+    "clone_url": "https://github.com/RitOnchain/awesome-claude-trading.git",
+    "stars": 523,
+    "size": 583
   },
   {
     "name": "veristack-ai/face-recognition-api-javascript",
     "clone_url": "https://github.com/veristack-ai/face-recognition-api-javascript.git",
-    "stars": 242,
-    "size": 860
-  },
-  {
-    "name": "veristack-ai/face-recognition-api-python",
-    "clone_url": "https://github.com/veristack-ai/face-recognition-api-python.git",
-    "stars": 242,
+    "stars": 243,
     "size": 860
   },
   {
@@ -28,5 +16,17 @@
     "clone_url": "https://github.com/veristack-ai/id-document-verification-api-javascript.git",
     "stars": 242,
     "size": 1960
+  },
+  {
+    "name": "veristack-ai/id-document-verification-api-python",
+    "clone_url": "https://github.com/veristack-ai/id-document-verification-api-python.git",
+    "stars": 241,
+    "size": 1963
+  },
+  {
+    "name": "veristack-ai/face-recognition-api-python",
+    "clone_url": "https://github.com/veristack-ai/face-recognition-api-python.git",
+    "stars": 241,
+    "size": 860
   }
 ]
