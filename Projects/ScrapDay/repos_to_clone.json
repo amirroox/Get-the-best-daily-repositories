@@ -2,31 +2,31 @@
   {
     "name": "RitOnchain/awesome-claude-trading",
     "clone_url": "https://github.com/RitOnchain/awesome-claude-trading.git",
-    "stars": 523,
-    "size": 583
+    "stars": 2504,
+    "size": 1380
+  },
+  {
+    "name": "weightspacelabs/theta",
+    "clone_url": "https://github.com/weightspacelabs/theta.git",
+    "stars": 267,
+    "size": 1644
   },
   {
     "name": "veristack-ai/face-recognition-api-javascript",
     "clone_url": "https://github.com/veristack-ai/face-recognition-api-javascript.git",
     "stars": 243,
-    "size": 860
+    "size": 877
   },
   {
     "name": "veristack-ai/id-document-verification-api-javascript",
     "clone_url": "https://github.com/veristack-ai/id-document-verification-api-javascript.git",
-    "stars": 242,
-    "size": 1960
+    "stars": 241,
+    "size": 2078
   },
   {
     "name": "veristack-ai/id-document-verification-api-python",
     "clone_url": "https://github.com/veristack-ai/id-document-verification-api-python.git",
-    "stars": 241,
-    "size": 1963
-  },
-  {
-    "name": "veristack-ai/face-recognition-api-python",
-    "clone_url": "https://github.com/veristack-ai/face-recognition-api-python.git",
-    "stars": 241,
-    "size": 860
+    "stars": 240,
+    "size": 2083
   }
 ]
