@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-07 .. 2026-12-09)
+# Latest Repositories (2026-12-08 .. 2026-12-10)
 
-- [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) (2504)
-- [weightspacelabs/theta](https://github.com/weightspacelabs/theta) (267)
-- [veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript) (243)
-- [veristack-ai/id-document-verification-api-javascript](https://github.com/veristack-ai/id-document-verification-api-javascript) (241)
-- [veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python) (240)
+- [tiann/iDroid](https://github.com/tiann/iDroid) (1921)
+- [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) (474)
+- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) (323)
+- [FaceOnLive/Face-Liveness-Detection-SDK-Windows](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Windows) (259)
+- [FaceOnLive/Face-Recognition-SDK-ReactNative](https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative) (258)

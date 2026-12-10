@@ -1,32 +1,32 @@
 [
   {
-    "name": "RitOnchain/awesome-claude-trading",
-    "clone_url": "https://github.com/RitOnchain/awesome-claude-trading.git",
-    "stars": 2504,
-    "size": 1380
+    "name": "tiann/iDroid",
+    "clone_url": "https://github.com/tiann/iDroid.git",
+    "stars": 1921,
+    "size": 447
   },
   {
-    "name": "weightspacelabs/theta",
-    "clone_url": "https://github.com/weightspacelabs/theta.git",
-    "stars": 267,
-    "size": 1644
+    "name": "facebookresearch/universal-brain",
+    "clone_url": "https://github.com/facebookresearch/universal-brain.git",
+    "stars": 474,
+    "size": 892
   },
   {
-    "name": "veristack-ai/face-recognition-api-javascript",
-    "clone_url": "https://github.com/veristack-ai/face-recognition-api-javascript.git",
-    "stars": 243,
-    "size": 877
+    "name": "51bodila/quant-trading-math",
+    "clone_url": "https://github.com/51bodila/quant-trading-math.git",
+    "stars": 323,
+    "size": 1208
   },
   {
-    "name": "veristack-ai/id-document-verification-api-javascript",
-    "clone_url": "https://github.com/veristack-ai/id-document-verification-api-javascript.git",
-    "stars": 241,
-    "size": 2078
+    "name": "FaceOnLive/Face-Liveness-Detection-SDK-Windows",
+    "clone_url": "https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Windows.git",
+    "stars": 259,
+    "size": 1648
   },
   {
-    "name": "veristack-ai/id-document-verification-api-python",
-    "clone_url": "https://github.com/veristack-ai/id-document-verification-api-python.git",
-    "stars": 240,
-    "size": 2083
+    "name": "FaceOnLive/Face-Recognition-SDK-ReactNative",
+    "clone_url": "https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative.git",
+    "stars": 258,
+    "size": 2427
   }
 ]
