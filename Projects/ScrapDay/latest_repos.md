@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-08 .. 2026-12-10)
+# Latest Repositories (2026-12-09 .. 2026-12-11)
 
-- [tiann/iDroid](https://github.com/tiann/iDroid) (1921)
-- [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) (474)
-- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) (323)
-- [FaceOnLive/Face-Liveness-Detection-SDK-Windows](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Windows) (259)
-- [FaceOnLive/Face-Recognition-SDK-ReactNative](https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative) (258)
+- [anomalyco/tear](https://github.com/anomalyco/tear) (1019)
+- [eltirera1986/tumblewick-sim](https://github.com/eltirera1986/tumblewick-sim) (818)
+- [reutalmodil1979/clayvane-sculpt](https://github.com/reutalmodil1979/clayvane-sculpt) (814)
+- [lipszuperna1977/quadloom-retopo](https://github.com/lipszuperna1977/quadloom-retopo) (808)
+- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) (477)
