@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-09 .. 2026-12-11)
+# Latest Repositories (2026-12-10 .. 2026-12-12)
 
-- [anomalyco/tear](https://github.com/anomalyco/tear) (1019)
-- [eltirera1986/tumblewick-sim](https://github.com/eltirera1986/tumblewick-sim) (818)
-- [reutalmodil1979/clayvane-sculpt](https://github.com/reutalmodil1979/clayvane-sculpt) (814)
-- [lipszuperna1977/quadloom-retopo](https://github.com/lipszuperna1977/quadloom-retopo) (808)
-- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) (477)
+- [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) (504)
+- [CustodianSpire/Lossless-Scaling-2026](https://github.com/CustodianSpire/Lossless-Scaling-2026) (466)
+- [matedor159/almacen-mvp](https://github.com/matedor159/almacen-mvp) (338)
+- [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) (223)
+- [lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings) (145)
