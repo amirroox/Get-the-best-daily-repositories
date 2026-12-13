@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-10 .. 2026-12-12)
+# Latest Repositories (2026-12-11 .. 2026-12-13)
 
-- [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) (504)
-- [CustodianSpire/Lossless-Scaling-2026](https://github.com/CustodianSpire/Lossless-Scaling-2026) (466)
-- [matedor159/almacen-mvp](https://github.com/matedor159/almacen-mvp) (338)
-- [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) (223)
-- [lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings) (145)
+- [MeshInfiltratorGuide/Lossless-Scaling-2026](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026) (1355)
+- [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) (538)
+- [huami1314/Facet](https://github.com/huami1314/Facet) (382)
+- [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) (213)
+- [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) (180)
