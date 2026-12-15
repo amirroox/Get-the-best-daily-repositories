@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-12 .. 2026-12-14)
+# Latest Repositories (2026-12-13 .. 2026-12-15)
 
-- [MemoryRookTunnel/Lossless-Scaling-Desktop](https://github.com/MemoryRookTunnel/Lossless-Scaling-Desktop) (275)
-- [FONSmartChain/fsc-signet](https://github.com/FONSmartChain/fsc-signet) (269)
-- [yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi) (155)
-- [thita-ai/take-home-assignments](https://github.com/thita-ai/take-home-assignments) (105)
-- [zk19177/cursor-ai-windows](https://github.com/zk19177/cursor-ai-windows) (103)
+- [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable) (321)
+- [joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files) (304)
+- [ardov/lumos-ar](https://github.com/ardov/lumos-ar) (236)
+- [soflomart/proof-of-humanity](https://github.com/soflomart/proof-of-humanity) (234)
+- [icodehq/opensky](https://github.com/icodehq/opensky) (179)
