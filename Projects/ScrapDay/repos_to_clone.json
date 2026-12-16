@@ -1,32 +1,32 @@
 [
   {
-    "name": "icodehq/icode-dive",
-    "clone_url": "https://github.com/icodehq/icode-dive.git",
-    "stars": 410,
-    "size": 4638
+    "name": "naklecha/caramel-2",
+    "clone_url": "https://github.com/naklecha/caramel-2.git",
+    "stars": 399,
+    "size": 581
+  },
+  {
+    "name": "teee000/Roll-JEPA",
+    "clone_url": "https://github.com/teee000/Roll-JEPA.git",
+    "stars": 318,
+    "size": 1279
   },
   {
     "name": "EschatiaLabs/localdive",
     "clone_url": "https://github.com/EschatiaLabs/localdive.git",
-    "stars": 224,
-    "size": 1963
+    "stars": 307,
+    "size": 3499
   },
   {
     "name": "RitOnchain/awesome-claude-certifications",
     "clone_url": "https://github.com/RitOnchain/awesome-claude-certifications.git",
-    "stars": 161,
-    "size": 4036
+    "stars": 288,
+    "size": 4388
   },
   {
-    "name": "Get455by/crypto-trading-bots",
-    "clone_url": "https://github.com/Get455by/crypto-trading-bots.git",
-    "stars": 158,
-    "size": 3700
-  },
-  {
-    "name": "rfgplk/fibmalloc",
-    "clone_url": "https://github.com/rfgplk/fibmalloc.git",
-    "stars": 129,
-    "size": 4881
+    "name": "huizhi-ai/AI-IAM",
+    "clone_url": "https://github.com/huizhi-ai/AI-IAM.git",
+    "stars": 217,
+    "size": 2210
   }
 ]
