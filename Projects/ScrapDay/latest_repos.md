@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-13 .. 2026-12-15)
+# Latest Repositories (2026-12-14 .. 2026-12-16)
 
-- [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable) (321)
-- [joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files) (304)
-- [ardov/lumos-ar](https://github.com/ardov/lumos-ar) (236)
-- [soflomart/proof-of-humanity](https://github.com/soflomart/proof-of-humanity) (234)
-- [icodehq/opensky](https://github.com/icodehq/opensky) (179)
+- [icodehq/icode-dive](https://github.com/icodehq/icode-dive) (410)
+- [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) (224)
+- [RitOnchain/awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) (161)
+- [Get455by/crypto-trading-bots](https://github.com/Get455by/crypto-trading-bots) (158)
+- [rfgplk/fibmalloc](https://github.com/rfgplk/fibmalloc) (129)
