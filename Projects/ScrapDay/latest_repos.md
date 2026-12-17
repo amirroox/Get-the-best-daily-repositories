@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-14 .. 2026-12-16)
+# Latest Repositories (2026-12-15 .. 2026-12-17)
 
-- [naklecha/caramel-2](https://github.com/naklecha/caramel-2) (399)
-- [teee000/Roll-JEPA](https://github.com/teee000/Roll-JEPA) (318)
-- [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) (307)
-- [RitOnchain/awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) (288)
-- [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) (217)
+- [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) (735)
+- [naklecha/caramel-2](https://github.com/naklecha/caramel-2) (512)
+- [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) (252)
+- [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) (235)
+- [feralsharkprovide/Lossless-Scaling-Desktop](https://github.com/feralsharkprovide/Lossless-Scaling-Desktop) (171)
