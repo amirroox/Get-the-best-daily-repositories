@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-15 .. 2026-12-17)
+# Latest Repositories (2026-12-16 .. 2026-12-18)
 
-- [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) (1435)
-- [naklecha/caramel-2](https://github.com/naklecha/caramel-2) (643)
-- [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) (568)
-- [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) (445)
-- [DanielOu1208/stardive](https://github.com/DanielOu1208/stardive) (223)
+- [jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive) (333)
+- [ozgurdesign/irogasane](https://github.com/ozgurdesign/irogasane) (177)
+- [MindPrawnIgnite/Lossless-Scaling-Desktop](https://github.com/MindPrawnIgnite/Lossless-Scaling-Desktop) (151)
+- [wy51ai/weduboard](https://github.com/wy51ai/weduboard) (145)
+- [ycwdjb599-hub/anime-character-studio](https://github.com/ycwdjb599-hub/anime-character-studio) (117)
