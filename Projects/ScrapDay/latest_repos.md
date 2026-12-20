@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-17 .. 2026-12-19)
+# Latest Repositories (2026-12-18 .. 2026-12-20)
 
-- [heartchameleonneedle/Lossless-Scaling-2026](https://github.com/heartchameleonneedle/Lossless-Scaling-2026) (1007)
-- [Bndrwe/bob](https://github.com/Bndrwe/bob) (786)
-- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) (258)
-- [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit) (196)
-- [GudevPatrik/BarkLM](https://github.com/GudevPatrik/BarkLM) (180)
+- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) (702)
+- [Dreamulworship/Lossless-Scaling-2026](https://github.com/Dreamulworship/Lossless-Scaling-2026) (488)
+- [RitOnchain/opentick](https://github.com/RitOnchain/opentick) (303)
+- [rafaelvieiradelima/poseidons-kiss](https://github.com/rafaelvieiradelima/poseidons-kiss) (207)
+- [GudevPatrik/BarkLM](https://github.com/GudevPatrik/BarkLM) (166)
