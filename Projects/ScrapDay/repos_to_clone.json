@@ -1,32 +1,32 @@
 [
   {
-    "name": "houlong-xiong/Harmonic-Reasoning",
-    "clone_url": "https://github.com/houlong-xiong/Harmonic-Reasoning.git",
-    "stars": 464,
-    "size": 510
-  },
-  {
-    "name": "taylorotwell/tables",
-    "clone_url": "https://github.com/taylorotwell/tables.git",
-    "stars": 305,
-    "size": 3750
-  },
-  {
     "name": "southforemancrack/Lossless-Scaling-Desktop",
     "clone_url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop.git",
-    "stars": 302,
+    "stars": 729,
     "size": 138
   },
   {
-    "name": "Zambrini/squirrel-view-opus-5-6",
-    "clone_url": "https://github.com/Zambrini/squirrel-view-opus-5-6.git",
-    "stars": 261,
-    "size": 104
+    "name": "houlong-xiong/Harmonic-Reasoning",
+    "clone_url": "https://github.com/houlong-xiong/Harmonic-Reasoning.git",
+    "stars": 547,
+    "size": 510
   },
   {
-    "name": "Xin200203/UMI-GT",
-    "clone_url": "https://github.com/Xin200203/UMI-GT.git",
-    "stars": 261,
-    "size": 1351
+    "name": "zeeekh35k/deepseek-pojia",
+    "clone_url": "https://github.com/zeeekh35k/deepseek-pojia.git",
+    "stars": 453,
+    "size": 283
+  },
+  {
+    "name": "owencherry/CVE-2026-142748-Defender",
+    "clone_url": "https://github.com/owencherry/CVE-2026-142748-Defender.git",
+    "stars": 347,
+    "size": 247
+  },
+  {
+    "name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+    "clone_url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening.git",
+    "stars": 343,
+    "size": 248
   }
 ]
