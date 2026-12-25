@@ -2,8 +2,14 @@
   {
     "name": "cvhris144/uncensored-ai-photo-video-generators",
     "clone_url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators.git",
-    "stars": 2217,
+    "stars": 2510,
     "size": 917
+  },
+  {
+    "name": "fursonek/smooth",
+    "clone_url": "https://github.com/fursonek/smooth.git",
+    "stars": 1717,
+    "size": 4977
   },
   {
     "name": "graphviceroymodify/Lossless-Scaling-Desktop",
@@ -12,21 +18,15 @@
     "size": 142
   },
   {
-    "name": "URBoRTEX/fartuk-resto",
-    "clone_url": "https://github.com/URBoRTEX/fartuk-resto.git",
-    "stars": 303,
-    "size": 3832
+    "name": "Abomination81/magic-scraper",
+    "clone_url": "https://github.com/Abomination81/magic-scraper.git",
+    "stars": 441,
+    "size": 1973
   },
   {
     "name": "perfree/deskglaze",
     "clone_url": "https://github.com/perfree/deskglaze.git",
-    "stars": 283,
-    "size": 678
-  },
-  {
-    "name": "Abomination81/magic-scraper",
-    "clone_url": "https://github.com/Abomination81/magic-scraper.git",
-    "stars": 203,
-    "size": 1973
+    "stars": 402,
+    "size": 724
   }
 ]
