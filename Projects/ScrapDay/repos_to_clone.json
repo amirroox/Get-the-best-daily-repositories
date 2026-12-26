@@ -2,31 +2,31 @@
   {
     "name": "Revealer-team/Terminus",
     "clone_url": "https://github.com/Revealer-team/Terminus.git",
-    "stars": 355,
+    "stars": 677,
     "size": 1769
+  },
+  {
+    "name": "ThornMinister31/Lossless-Scaling-Desktop",
+    "clone_url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop.git",
+    "stars": 626,
+    "size": 166
   },
   {
     "name": "rysana-os/ftlc",
     "clone_url": "https://github.com/rysana-os/ftlc.git",
-    "stars": 188,
-    "size": 2811
+    "stars": 596,
+    "size": 2593
   },
   {
-    "name": "rammcodes/rust-studio",
-    "clone_url": "https://github.com/rammcodes/rust-studio.git",
-    "stars": 173,
-    "size": 3026
+    "name": "everettjf/PocketNT",
+    "clone_url": "https://github.com/everettjf/PocketNT.git",
+    "stars": 420,
+    "size": 2770
   },
   {
     "name": "madewithcue/cuedesign",
     "clone_url": "https://github.com/madewithcue/cuedesign.git",
-    "stars": 147,
-    "size": 3827
-  },
-  {
-    "name": "montalesdennis877-cmd/wonder-share-full",
-    "clone_url": "https://github.com/montalesdennis877-cmd/wonder-share-full.git",
-    "stars": 133,
-    "size": 532
+    "stars": 241,
+    "size": 4484
   }
 ]
