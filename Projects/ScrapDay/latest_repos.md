@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-23 .. 2026-12-25)
+# Latest Repositories (2026-12-24 .. 2026-12-26)
 
-- [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) (2510)
-- [fursonek/smooth](https://github.com/fursonek/smooth) (1717)
-- [graphviceroymodify/Lossless-Scaling-Desktop](https://github.com/graphviceroymodify/Lossless-Scaling-Desktop) (497)
-- [Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper) (441)
-- [perfree/deskglaze](https://github.com/perfree/deskglaze) (402)
+- [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) (355)
+- [rysana-os/ftlc](https://github.com/rysana-os/ftlc) (188)
+- [rammcodes/rust-studio](https://github.com/rammcodes/rust-studio) (173)
+- [madewithcue/cuedesign](https://github.com/madewithcue/cuedesign) (147)
+- [montalesdennis877-cmd/wonder-share-full](https://github.com/montalesdennis877-cmd/wonder-share-full) (133)
