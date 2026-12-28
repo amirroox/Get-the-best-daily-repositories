@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-25 .. 2026-12-27)
+# Latest Repositories (2026-12-26 .. 2026-12-28)
 
-- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) (2454)
-- [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) (1639)
-- [everettjf/PocketNT](https://github.com/everettjf/PocketNT) (1175)
-- [ashhart/HKV](https://github.com/ashhart/HKV) (650)
-- [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot) (566)
+- [DoneitP1/DepBisect](https://github.com/DoneitP1/DepBisect) (254)
+- [EddizEge/nobody](https://github.com/EddizEge/nobody) (248)
+- [aigamedev916/anime-body](https://github.com/aigamedev916/anime-body) (167)
+- [typeu910722-gife/nvidia-simready-3d](https://github.com/typeu910722-gife/nvidia-simready-3d) (140)
+- [huami1314/Awe](https://github.com/huami1314/Awe) (98)
