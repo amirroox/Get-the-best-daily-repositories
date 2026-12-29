@@ -1,32 +1,32 @@
 [
   {
-    "name": "Lavenderbytreat/Lossless-Scaling-Desktop",
-    "clone_url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop.git",
-    "stars": 1043,
-    "size": 166
-  },
-  {
     "name": "NarYuki/Droidmony",
     "clone_url": "https://github.com/NarYuki/Droidmony.git",
-    "stars": 686,
-    "size": 881
+    "stars": 1401,
+    "size": 1174
+  },
+  {
+    "name": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+    "clone_url": "https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop.git",
+    "stars": 1108,
+    "size": 158
   },
   {
     "name": "SandAI-org/MAGI-2",
     "clone_url": "https://github.com/SandAI-org/MAGI-2.git",
-    "stars": 495,
+    "stars": 647,
     "size": 2260
   },
   {
     "name": "every-app/openhawk",
     "clone_url": "https://github.com/every-app/openhawk.git",
-    "stars": 318,
+    "stars": 461,
     "size": 3038
   },
   {
     "name": "LayoutXML/Umber-Finch-check",
     "clone_url": "https://github.com/LayoutXML/Umber-Finch-check.git",
-    "stars": 242,
-    "size": 188
+    "stars": 409,
+    "size": 206
   }
 ]
