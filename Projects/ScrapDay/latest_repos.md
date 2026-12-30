@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-27 .. 2026-12-29)
+# Latest Repositories (2026-12-28 .. 2026-12-30)
 
-- [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) (1401)
-- [ApexAdmiralSwitch/Lossless-Scaling-Desktop](https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop) (1108)
-- [SandAI-org/MAGI-2](https://github.com/SandAI-org/MAGI-2) (647)
-- [every-app/openhawk](https://github.com/every-app/openhawk) (461)
-- [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) (409)
+- [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside) (326)
+- [rileycx/better-microcopy](https://github.com/rileycx/better-microcopy) (301)
+- [xikhar/shadeland](https://github.com/xikhar/shadeland) (171)
+- [frankchu91/elemental-agent-skills](https://github.com/frankchu91/elemental-agent-skills) (171)
+- [w1lliam1338/devmp](https://github.com/w1lliam1338/devmp) (169)
