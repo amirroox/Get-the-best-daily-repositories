@@ -1,32 +1,32 @@
 [
   {
+    "name": "Spynovastaple/Lossless-Scaling-Desktop",
+    "clone_url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop.git",
+    "stars": 1156,
+    "size": 146
+  },
+  {
     "name": "xraymemory/shrooms.md",
     "clone_url": "https://github.com/xraymemory/shrooms.md.git",
-    "stars": 722,
+    "stars": 1041,
     "size": 329
   },
   {
     "name": "34306/jinsb",
     "clone_url": "https://github.com/34306/jinsb.git",
-    "stars": 577,
-    "size": 2462
+    "stars": 887,
+    "size": 3140
   },
   {
     "name": "Zefan-Cai/LastKV",
     "clone_url": "https://github.com/Zefan-Cai/LastKV.git",
-    "stars": 318,
+    "stars": 669,
     "size": 506
   },
   {
     "name": "knottyapartme/gta6-pc-port-launcher",
     "clone_url": "https://github.com/knottyapartme/gta6-pc-port-launcher.git",
-    "stars": 272,
+    "stars": 318,
     "size": 1768
-  },
-  {
-    "name": "gabrielbuzziv/social-farm",
-    "clone_url": "https://github.com/gabrielbuzziv/social-farm.git",
-    "stars": 231,
-    "size": 1479
   }
 ]
