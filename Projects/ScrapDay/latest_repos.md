@@ -1,7 +1,7 @@
-# Latest Repositories (2026-12-29 .. 2026-12-31)
+# Latest Repositories (2026-12-30 .. 2027-01-01)
 
-- [Spynovastaple/Lossless-Scaling-Desktop](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) (1156)
-- [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md) (1041)
-- [34306/jinsb](https://github.com/34306/jinsb) (887)
-- [Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) (669)
-- [knottyapartme/gta6-pc-port-launcher](https://github.com/knottyapartme/gta6-pc-port-launcher) (318)
+- [destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review) (996)
+- [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison) (863)
+- [yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard) (375)
+- [KinGao294/voicedive](https://github.com/KinGao294/voicedive) (354)
+- [di404/lvdou-tts](https://github.com/di404/lvdou-tts) (226)
